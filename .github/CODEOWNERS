@@ -1,0 +1,8 @@
+# Default owner for everything — gets auto-requested on every PR.
+* @tal7aouy
+
+# Safety-critical files: changes here should always be maintainer-reviewed.
+/scripts/lint_skills.py            @tal7aouy
+/scripts/.identifier-denylist.sha256 @tal7aouy
+/.github/                          @tal7aouy
+/SECURITY.md                       @tal7aouy
